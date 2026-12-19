@@ -1,4 +1,4 @@
-# Smart Food Delivery Monitoring System
+﻿# Smart Food Delivery Monitoring System
 
 End-to-end big data pipeline built with **Spark SQL**, **Spark Structured Streaming**, **Spark ML** and **Apache Airflow**, all running in Docker.
 
@@ -116,6 +116,6 @@ Open http://localhost:4040 while a job is running:
 
 ## 8. Team
 
-- Member 1: <Rodina Mohamed>
-- Member 2: <Rahma Waheed>
-- Member 3: <Nada Emad>
+- Member 1: Rodina Mohamed
+- Member 2: Rahma Waheed
+- Member 3: Nada Emad
