@@ -1,0 +1,11 @@
+pkgs/*.tar.gz
+data/raw/test.csv
+data/raw/Sample_Submission.csv
+data/clean/
+data/analysis/
+data/stream_input/
+data/stream_output/
+models/delay_model/
+logs/
+__pycache__/
+*.pyc
